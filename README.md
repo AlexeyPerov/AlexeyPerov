@@ -99,7 +99,7 @@
       Desktop app for editing portfolio and studio sites — build static pages and preview locally before publishing.
     </td>
     <td width="50%" valign="top" style="border: none;">
-      <strong><a href="https://github.com/AlexeyPerov/MacOS-SOCKS-Proxy">MacOS-SOCKS-Proxy</a></strong><br/>
+      <strong><a href="https://github.com/AlexeyPerov/MacOS-SOCKS-Proxy">MacOS-SOCKS-Proxy</a></strong> · ⭐ 1<br/>
       Minimal macOS app to manage SSH SOCKS proxy connections with health checks and auto-reconnect.
     </td>
   </tr>
