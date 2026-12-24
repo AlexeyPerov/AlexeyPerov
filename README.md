@@ -41,7 +41,7 @@
       Summary of all textures and atlases in a Unity project.
     </td>
     <td width="50%" valign="top" style="border: none;">
-      <strong><a href="https://github.com/AlexeyPerov/Unity-Scanner">Unity-Scanner</a></strong> · ⭐ 7<br/>
+      <strong><a href="https://github.com/AlexeyPerov/Unity-Scanner">Unity-Scanner</a></strong> · ⭐ 8<br/>
       Unified Editor & MCP tool for project health analysis across dependencies, materials, textures, addressables, and more.
     </td>
   </tr>
